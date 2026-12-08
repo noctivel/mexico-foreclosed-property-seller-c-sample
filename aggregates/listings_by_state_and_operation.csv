@@ -1,0 +1,34 @@
+state_code,state,operation_type,listings
+01,Aguascalientes,Venta,5
+02,Baja California,Venta,108
+03,Baja California Sur,Venta,98
+04,Campeche,Venta,60
+05,Coahuila,Venta,99
+06,Colima,Venta,6
+07,Chiapas,Venta,184
+08,Chihuahua,Venta,25
+09,Ciudad de México,Venta,218
+10,Durango,Venta,39
+11,Guanajuato,Venta,113
+12,Guerrero,Venta,71
+13,Hidalgo,Venta,24
+14,Jalisco,Venta,419
+15,Estado de México,Venta,1457
+16,Michoacán,Venta,55
+17,Morelos,Venta,25
+18,Nayarit,Venta,104
+19,Nuevo León,Venta,97
+20,Oaxaca,Venta,39
+21,Puebla,Venta,179
+22,Querétaro,Venta,40
+23,Quintana Roo,Venta,675
+24,San Luis Potosí,Venta,38
+25,Sinaloa,Venta,155
+26,Sonora,Venta,209
+27,Tabasco,Venta,35
+28,Tamaulipas,Venta,158
+29,Tlaxcala,Venta,38
+30,Veracruz,Venta,255
+31,Yucatán,Venta,32
+32,Zacatecas,Venta,8
+,Not stated,Venta,1

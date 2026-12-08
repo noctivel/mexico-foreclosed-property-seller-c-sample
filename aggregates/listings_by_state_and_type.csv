@@ -1,0 +1,96 @@
+state_code,state,property_type,listings
+01,Aguascalientes,Not stated,4
+01,Aguascalientes,Casa,1
+02,Baja California,Not stated,89
+02,Baja California,Vivienda,17
+02,Baja California,Casa,2
+03,Baja California Sur,Not stated,87
+03,Baja California Sur,Vivienda,6
+03,Baja California Sur,Casa,3
+03,Baja California Sur,Departamento,2
+04,Campeche,Not stated,48
+04,Campeche,Vivienda,11
+04,Campeche,Casa,1
+05,Coahuila,Not stated,94
+05,Coahuila,Vivienda,3
+05,Coahuila,Casa,2
+06,Colima,Not stated,6
+07,Chiapas,Not stated,177
+07,Chiapas,Casa,3
+07,Chiapas,Vivienda,3
+07,Chiapas,Departamento,1
+08,Chihuahua,Not stated,24
+08,Chihuahua,Terreno,1
+09,Ciudad de México,Not stated,194
+09,Ciudad de México,Vivienda,19
+09,Ciudad de México,Departamento,3
+09,Ciudad de México,Casa,2
+10,Durango,Not stated,25
+10,Durango,Vivienda,14
+11,Guanajuato,Not stated,76
+11,Guanajuato,Vivienda,37
+12,Guerrero,Not stated,63
+12,Guerrero,Casa,4
+12,Guerrero,Vivienda,4
+13,Hidalgo,Not stated,19
+13,Hidalgo,Vivienda,3
+13,Hidalgo,Casa,2
+14,Jalisco,Not stated,374
+14,Jalisco,Vivienda,23
+14,Jalisco,Casa,22
+15,Estado de México,Not stated,1295
+15,Estado de México,Vivienda,88
+15,Estado de México,Casa,63
+15,Estado de México,Departamento,10
+15,Estado de México,Edificio,1
+16,Michoacán,Not stated,52
+16,Michoacán,Casa,1
+16,Michoacán,Terreno,1
+16,Michoacán,Vivienda,1
+17,Morelos,Not stated,18
+17,Morelos,Vivienda,4
+17,Morelos,Terreno,2
+17,Morelos,Casa,1
+18,Nayarit,Not stated,102
+18,Nayarit,Casa,2
+19,Nuevo León,Not stated,81
+19,Nuevo León,Vivienda,16
+20,Oaxaca,Not stated,27
+20,Oaxaca,Casa,9
+20,Oaxaca,Departamento,2
+20,Oaxaca,Vivienda,1
+21,Puebla,Not stated,138
+21,Puebla,Bodega / Nave industrial,28
+21,Puebla,Casa,10
+21,Puebla,Vivienda,3
+22,Querétaro,Not stated,25
+22,Querétaro,Vivienda,13
+22,Querétaro,Casa,1
+22,Querétaro,Departamento,1
+23,Quintana Roo,Not stated,551
+23,Quintana Roo,Vivienda,100
+23,Quintana Roo,Casa,24
+24,San Luis Potosí,Not stated,33
+24,San Luis Potosí,Casa,2
+24,San Luis Potosí,Vivienda,2
+24,San Luis Potosí,Terreno,1
+25,Sinaloa,Not stated,100
+25,Sinaloa,Vivienda,55
+26,Sonora,Not stated,197
+26,Sonora,Vivienda,10
+26,Sonora,Casa,2
+27,Tabasco,Not stated,35
+28,Tamaulipas,Not stated,149
+28,Tamaulipas,Vivienda,8
+28,Tamaulipas,Casa,1
+29,Tlaxcala,Not stated,30
+29,Tlaxcala,Casa,6
+29,Tlaxcala,Vivienda,2
+30,Veracruz,Not stated,208
+30,Veracruz,Casa,39
+30,Veracruz,Vivienda,8
+31,Yucatán,Not stated,30
+31,Yucatán,Vivienda,2
+32,Zacatecas,Not stated,7
+32,Zacatecas,Vivienda,1
+,Not stated,Not stated,1
