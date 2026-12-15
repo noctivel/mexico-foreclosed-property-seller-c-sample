@@ -1,0 +1,99 @@
+state_code,state,municipality_code,municipality,property_type,operation_type,sale_instrument,currency,listings,priced_listings,price_p25,price_median,price_p75,area_priced_listings,price_per_m2_median
+02,Baja California,02001,Ensenada,Not stated,Venta,rights_assignment,MXN,29,29,136000,174000,214000,25,3197
+02,Baja California,02002,Mexicali,Not stated,Venta,rights_assignment,MXN,14,14,105750,141000,196250,,
+02,Baja California,02002,Mexicali,Vivienda,Venta,property,Not stated,15,,,,,,
+02,Baja California,02004,Tijuana,Not stated,Venta,rights_assignment,MXN,21,16,134000,242580,424403,14,4269
+03,Baja California Sur,03003,La Paz,Not stated,Venta,rights_assignment,MXN,23,17,166000,275000,367000,15,3761
+03,Baja California Sur,03008,Los Cabos,Not stated,Venta,rights_assignment,MXN,53,53,133000,178000,242000,47,2680
+04,Campeche,04002,Campeche,Not stated,Venta,rights_assignment,MXN,11,,,,,,
+04,Campeche,04003,Carmen,Not stated,Venta,rights_assignment,MXN,12,12,156500,210500,323000,,
+04,Campeche,04003,Carmen,Not stated,Venta,rights_assignment,Not stated,13,,,,,,
+04,Campeche,04003,Carmen,Vivienda,Venta,property,Not stated,11,,,,,,
+05,Coahuila,05035,Torreón,Not stated,Venta,rights_assignment,MXN,64,64,78000,92500,119000,63,1586
+07,Chiapas,07101,Tuxtla Gutiérrez,Not stated,Venta,rights_assignment,MXN,149,140,130000,144000,148000,15,3176
+09,Ciudad de México,09007,Iztapalapa,Not stated,Venta,property,Not stated,44,,,,,,
+09,Ciudad de México,09007,Iztapalapa,Not stated,Venta,rights_assignment,MXN,83,23,55700,141000,211500,12,4616
+09,Ciudad de México,09007,Iztapalapa,Not stated,Venta,rights_assignment,Not stated,13,,,,,,
+09,Ciudad de México,09015,Cuauhtémoc,Not stated,Venta,property,Not stated,11,,,,,,
+09,Ciudad de México,09015,Cuauhtémoc,Not stated,Venta,rights_assignment,MXN,10,,,,,,
+09,Ciudad de México,09017,Venustiano Carranza,Not stated,Venta,rights_assignment,MXN,10,,,,,,
+10,Durango,10007,Gómez Palacio,Not stated,Venta,rights_assignment,MXN,12,12,166250,274500,520500,12,3003
+10,Durango,10007,Gómez Palacio,Vivienda,Venta,property,Not stated,14,,,,,,
+11,Guanajuato,11020,León,Not stated,Venta,rights_assignment,MXN,42,40,139973,209000,273750,32,2517
+11,Guanajuato,11020,León,Vivienda,Venta,property,Not stated,22,,,,,,
+11,Guanajuato,11031,San Francisco del Rincón,Vivienda,Venta,property,Not stated,11,,,,,,
+12,Guerrero,12001,Acapulco de Juárez,Not stated,Venta,rights_assignment,MXN,30,27,121000,214000,280500,19,3311
+12,Guerrero,12038,Zihuatanejo de Azueta,Not stated,Venta,rights_assignment,Not stated,14,,,,,,
+14,Jalisco,14039,Guadalajara,Not stated,Venta,rights_assignment,MXN,13,13,242000,368000,475000,10,3337
+14,Jalisco,14067,Puerto Vallarta,Not stated,Venta,rights_assignment,MXN,21,19,126000,161000,280500,,
+14,Jalisco,14067,Puerto Vallarta,Vivienda,Venta,property,Not stated,19,,,,,,
+14,Jalisco,14097,Tlajomulco de Zúñiga,Not stated,Venta,rights_assignment,MXN,191,164,87750,98000,178250,146,1955
+14,Jalisco,14098,San Pedro Tlaquepaque,Not stated,Venta,rights_assignment,MXN,36,36,169500,247000,290319,35,3354
+14,Jalisco,14101,Tonalá,Not stated,Venta,rights_assignment,MXN,60,54,159000,196000,239000,52,2866
+14,Jalisco,14120,Zapopan,Not stated,Venta,rights_assignment,MXN,21,20,260500,434500,528250,16,4259
+15,Estado de México,15002,Acolman,Not stated,Venta,property,MXN,15,15,72000,93750,160000,,
+15,Estado de México,15002,Acolman,Not stated,Venta,rights_assignment,MXN,52,50,98100,151000,181500,48,2585
+15,Estado de México,15020,Coacalco de Berriozábal,Not stated,Venta,rights_assignment,MXN,27,25,121000,273000,362000,17,5249
+15,Estado de México,15024,Cuautitlán,Not stated,Venta,rights_assignment,MXN,22,20,74125,83150,100850,,
+15,Estado de México,15025,Chalco,Not stated,Venta,rights_assignment,MXN,22,19,86350,111000,227500,,
+15,Estado de México,15029,Chicoloapan,Casa,Venta,property,MXN,14,14,66750,78375,92813,12,1552
+15,Estado de México,15029,Chicoloapan,Not stated,Venta,property,MXN,15,15,76125,121500,163125,12,1987
+15,Estado de México,15029,Chicoloapan,Not stated,Venta,rights_assignment,MXN,48,47,154000,184000,236000,46,3273
+15,Estado de México,15033,Ecatepec de Morelos,Not stated,Venta,rights_assignment,MXN,98,38,140000,184000,254500,23,3593
+15,Estado de México,15033,Ecatepec de Morelos,Not stated,Venta,rights_assignment,Not stated,53,,,,,,
+15,Estado de México,15033,Ecatepec de Morelos,Vivienda,Venta,property,Not stated,49,,,,,,
+15,Estado de México,15035,Huehuetoca,Not stated,Venta,property,Not stated,18,,,,,,
+15,Estado de México,15035,Huehuetoca,Not stated,Venta,rights_assignment,MXN,113,104,127000,143000,156000,97,2415
+15,Estado de México,15039,Ixtapaluca,Casa,Venta,property,MXN,17,17,239000,249000,307000,15,3550
+15,Estado de México,15039,Ixtapaluca,Not stated,Venta,property,MXN,14,14,225000,236000,240000,13,3550
+15,Estado de México,15039,Ixtapaluca,Not stated,Venta,property,Not stated,130,,,,,,
+15,Estado de México,15039,Ixtapaluca,Not stated,Venta,rights_assignment,MXN,137,78,136500,242000,296000,59,3583
+15,Estado de México,15081,Tecámac,Casa,Venta,property,MXN,15,15,229000,232000,245500,15,3735
+15,Estado de México,15081,Tecámac,Not stated,Venta,rights_assignment,MXN,308,301,159000,186000,239000,301,3072
+15,Estado de México,15081,Tecámac,Not stated,Venta,rights_assignment,Not stated,21,,,,,,
+15,Estado de México,15099,Texcoco,Not stated,Venta,rights_assignment,MXN,14,14,224000,238000,280000,14,4004
+15,Estado de México,15122,Valle de Chalco Solidaridad,Not stated,Venta,rights_assignment,MXN,28,28,120000,174000,226250,28,3008
+16,Michoacán,16088,Tarímbaro,Not stated,Venta,rights_assignment,MXN,16,16,170250,197000,221500,15,2621
+18,Nayarit,18020,Bahía de Banderas,Not stated,Venta,rights_assignment,MXN,95,83,92500,105000,127500,83,2702
+19,Nuevo León,19006,Apodaca,Not stated,Venta,rights_assignment,MXN,12,,,,,,
+19,Nuevo León,19031,Juárez,Not stated,Venta,rights_assignment,MXN,27,27,111000,172000,208500,22,2295
+19,Nuevo León,19031,Juárez,Vivienda,Venta,property,Not stated,11,,,,,,
+19,Nuevo León,19044,Sabinas Hidalgo,Not stated,Venta,rights_assignment,MXN,11,11,83500,86000,95000,11,2389
+19,Nuevo León,19048,Santa Catarina,Not stated,Venta,rights_assignment,MXN,13,,,,,,
+21,Puebla,21114,Puebla,Not stated,Venta,rights_assignment,MXN,36,32,94400,153000,232500,30,2593
+21,Puebla,21156,Tehuacán,Not stated,Venta,rights_assignment,MXN,13,12,57800,79350,174000,,
+21,Puebla,21164,Tepeaca,Bodega / Nave industrial,Venta,property,MXN,26,,,,,,
+21,Puebla,21164,Tepeaca,Not stated,Venta,property,MXN,28,,,,,,
+23,Quintana Roo,23005,Benito Juárez,Casa,Venta,property,MXN,19,19,93000,117000,131500,18,1956
+23,Quintana Roo,23005,Benito Juárez,Not stated,Venta,property,MXN,34,30,92300,111125,150500,24,1996
+23,Quintana Roo,23005,Benito Juárez,Not stated,Venta,rights_assignment,MXN,436,336,79000,110500,144000,328,2088
+23,Quintana Roo,23005,Benito Juárez,Not stated,Venta,rights_assignment,Not stated,22,,,,,,
+23,Quintana Roo,23005,Benito Juárez,Vivienda,Venta,property,Not stated,16,,,,,,
+23,Quintana Roo,23008,Solidaridad,Not stated,Venta,rights_assignment,MXN,24,18,76100,119500,155500,,
+23,Quintana Roo,23008,Solidaridad,Not stated,Venta,rights_assignment,Not stated,11,,,,,,
+23,Quintana Roo,23008,Solidaridad,Vivienda,Venta,property,Not stated,74,,,,,,
+24,San Luis Potosí,24028,San Luis Potosí,Not stated,Venta,rights_assignment,MXN,14,,,,,,
+24,San Luis Potosí,24035,Soledad de Graciano Sánchez,Not stated,Venta,rights_assignment,MXN,15,,,,,,
+25,Sinaloa,25001,Ahome,Not stated,Venta,rights_assignment,MXN,11,,,,,,
+25,Sinaloa,25006,Culiacán,Not stated,Venta,rights_assignment,MXN,31,28,54500,177500,249500,21,2598
+25,Sinaloa,25011,Guasave,Not stated,Venta,rights_assignment,MXN,19,16,52625,56950,59450,,
+25,Sinaloa,25011,Guasave,Vivienda,Venta,property,Not stated,38,,,,,,
+25,Sinaloa,25012,Mazatlán,Not stated,Venta,rights_assignment,MXN,12,10,106750,137000,175500,10,3544
+25,Sinaloa,25012,Mazatlán,Vivienda,Venta,property,Not stated,11,,,,,,
+26,Sonora,26018,Cajeme,Not stated,Venta,rights_assignment,MXN,81,71,71000,116000,165500,56,1916
+26,Sonora,26030,Hermosillo,Not stated,Venta,rights_assignment,MXN,56,55,133000,197000,339500,39,2808
+26,Sonora,26030,Hermosillo,Not stated,Venta,rights_assignment,Not stated,10,,,,,,
+26,Sonora,26048,Puerto Peñasco,Not stated,Venta,rights_assignment,MXN,12,11,63000,85000,116500,11,1657
+27,Tabasco,27004,Centro,Not stated,Venta,rights_assignment,MXN,17,17,244000,343000,504000,13,3458
+28,Tamaulipas,28009,Ciudad Madero,Not stated,Venta,property,Not stated,33,,,,,,
+28,Tamaulipas,28009,Ciudad Madero,Not stated,Venta,rights_assignment,MXN,15,,,,,,
+28,Tamaulipas,28022,Matamoros,Not stated,Venta,rights_assignment,MXN,11,11,127416,141000,212000,11,2733
+29,Tlaxcala,29038,Tzompantepec,Not stated,Venta,property,MXN,12,11,60750,75000,88125,,
+29,Tlaxcala,29038,Tzompantepec,Not stated,Venta,rights_assignment,MXN,14,13,170000,251000,294000,12,2697
+30,Veracruz,30048,Cosoleacaque,Casa,Venta,property,MXN,16,16,252000,252000,265500,16,2790
+30,Veracruz,30048,Cosoleacaque,Not stated,Venta,property,MXN,11,11,117375,202000,213500,,
+30,Veracruz,30048,Cosoleacaque,Not stated,Venta,rights_assignment,MXN,63,63,110450,194000,227000,62,2331
+30,Veracruz,30160,Álamo Temapache,Casa,Venta,property,MXN,12,12,68438,69375,81938,,
+30,Veracruz,30160,Álamo Temapache,Not stated,Venta,property,MXN,17,17,69000,69750,75750,,
+30,Veracruz,30193,Veracruz,Not stated,Venta,rights_assignment,MXN,51,48,100750,117500,143750,44,2414
+31,Yucatán,31050,Mérida,Not stated,Venta,rights_assignment,MXN,17,17,152000,229000,395000,16,2825
