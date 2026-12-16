@@ -8,6 +8,8 @@
 
 **Full dataset:** 5,069 rows in 62 columns; CSV and Parquet, with README and data dictionary. Full file: see [noctivel.com/en/datos/](https://noctivel.com/en/datos/?utm_source=github&utm_medium=dataset&utm_campaign=mexico-foreclosed-property-seller-c-sample) or write to contacto@noctivel.com
 
+**Buy the full file online:** [https://noctivel.gumroad.com/l/foreclosures-adj-c](https://noctivel.gumroad.com/l/foreclosures-adj-c)
+
 ## What is in this dataset
 
 | File | What it is |
